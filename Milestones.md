@@ -1,0 +1,31 @@
+## Stages of development
+
+This lists the development stages that GenericServices has been through, or are planned for the future, starting with the early versions and working forward to the newer versions, or planned versions:
+
+A few notes before we start:
+* Each service is assumed to be created using dependency injection (DI). GenericServices doesn't rely on this at all, but a lot of effort has been made to make DI simple with GenericServices.
+
+## Milestones list 
+
+### First valid version (mid June 2014)
+This consisted of two Generic typed versions of each command, apart from Delete which is very simple. Taking Update as an example this had:
+
+* `UpdateService<TEntity>` : This worked with the EF data classes and directly accessed the database
+* `UpdateService<TEntity,TDto>` : This worked through a DTO, i.e. the user interface dealt solely with the DTO and GenericServices, with the help of AutoMapper, converted this from/to the TEntity when reading/writing the database.
+
+This worked well and is the foundation of the code. However it was a bit 'wordly' when writing it out as you would end up with declarations like `IUpdateService<Customer,MyCustomerDto>`. It also made the dependancy injection slightly more complicated to set up.
+
+
+### Second main version (25th Sept 2014)
+This version used some clever code to work out whether the type was a DTO or not and create/call the right generic version of the methods. Also the type was given in the call, not the constructor which meant a simple, non-generic declaration could be used. This has a very small time overhead, but made the services much easier to use, e.g. for our Update service the declaration was now `UpdateService`.
+
+### Improvement based on using the code (See [release Beta4-3](https://github.com/JonPSmith/GenericServices/releases))
+Having started to use the code in more complex situations, and thinking more about Domain-Driven Design (DDD), the signatures of the underlying DTO code was changed. This is because in complex situations you need to override some/all of the DTO methods. The primary changes were:
+* Created separate `CreateDataFromDto`and `UpdateDataFromDto` methods as in DDD (and other situations) they need different code with different signatures. 
+* Changed the names/documentation of the inner DTO methods to show in what commands they were used in. This just makes it easier for the developer to work out what they need to override.
+
+### Next planned change
+As time goes on then the aim is to make GenericServices easier to use, and make room for other libraries. The next change will:
+* remove the `Action` methods so that GenericServices is just about database access. The action methods are about calling business processes and, while similar, do get in the way a bit.
+* Some improvements on how DTOs and copied and the inclusion of the very helpful [DelegateDecompiler](https://github.com/hazzik/DelegateDecompiler).
+* Create a GenericBase project with some of the common items in it. This is because I am developing a range of libraries for Security, Menus, Identity etc (sorry, these are not open-source).
