@@ -3,7 +3,7 @@
 This lists the development stages that GenericServices has been through, or are planned for the future, starting with the early versions and working forward to the newer versions, or planned versions:
 
 A few notes before we start:
-* Each service is assumed to be created using dependency injection (DI). GenericServices doesn't rely on this at all, but a lot of effort has been made to make DI simple with GenericServices.
+* Each service is assumed to be created using dependency injection (DI). GenericServices does not rely on DI at all (in fact it doesn't know anything about it), but a lot of effort has been made to make GenericServices simple to use with DI. An explanation of how DI can inject GenericServices into an ASP.NET MVC application can be found [here](http://samplemvcwebapp.net/Posts/CodeView) on the SampleMvcWebApp and it its [Git code](https://github.com/JonPSmith/SampleMvcWebApp)
 
 ## Milestones list 
 
