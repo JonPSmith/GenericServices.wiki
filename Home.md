@@ -1,6 +1,14 @@
 ## Welcome to the GenericServices wiki!
 
-This contains various notes and comments that add to the [readme.md](https://github.com/JonPSmith/GenericServices/blob/master/README.md).
+Please see the [readme.md file](https://github.com/JonPSmith/GenericServices/blob/master/README.md) for a general introduction on what GenericServices is all about.
+
+This wiki contains:
+* Documentation on the methods and usage
+* Milestones in its development
+
+Note: At the moment GenericServices is at a pre-release stage and the signatures of the various methods and properties are still changing.
+
+
 
 
 
