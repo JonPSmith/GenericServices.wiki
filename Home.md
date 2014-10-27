@@ -4,7 +4,7 @@ Please see the [readme.md file](https://github.com/JonPSmith/GenericServices/blo
 
 This wiki contains:
 * Documentation on the methods and usage
-* The configuration options
+* The configuration options (optional)
 * Milestones in its development
 
 Note: At the moment GenericServices is at a pre-release stage and the signatures of the various methods and properties are still changing.
