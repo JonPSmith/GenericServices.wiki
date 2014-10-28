@@ -1,9 +1,8 @@
 ## Configuration of GenericService
-GenericServices can be configured via the static class `ServicesConfiguration`.
-The following static properties or methods are available via `ServicesConfiguration`, 
-e.g. `ServicesConfiguration.SqlErrorDict()`. 
-Note that the default GenericServices will provide all the normal commands. 
-Configuration just adds extra features, like logging.
+GenericServices can be configured via the static class `GenericServicesConfig`.
+The following static properties or methods are available via `GenericServicesConfig`, 
+e.g. `GenericServicesConfig.SqlErrorDict()`. 
+Note that the default GenericServicesConfig will provide all the normal commands. 
 
 #### List of properties/commands
 
