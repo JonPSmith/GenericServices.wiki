@@ -2,8 +2,7 @@
 
 This lists the development stages that GenericServices has been through, or are planned for the future, starting with the early versions and working forward to the newer versions, or planned versions:
 
-A few notes before we start:
-* Each service is assumed to be created using dependency injection (DI). GenericServices does not rely on DI at all (in fact it doesn't know anything about it), but a lot of effort has been made to make GenericServices simple to use with DI. An explanation of how DI can inject GenericServices into an ASP.NET MVC application can be found [here](http://samplemvcwebapp.net/Posts/CodeView) on the SampleMvcWebApp and it its [Git code](https://github.com/JonPSmith/SampleMvcWebApp)
+Note that each service is assumed to be created using dependency injection (DI). GenericServices does not rely on DI at all (in fact it doesn't know anything about it), but a lot of effort has been made to make GenericServices simple to use with DI. An explanation of how DI can inject GenericServices into an ASP.NET MVC application can be found [here](http://samplemvcwebapp.net/Posts/CodeView) on the SampleMvcWebApp and it its [Git code](https://github.com/JonPSmith/SampleMvcWebApp)
 
 ## Milestones list 
 
@@ -24,8 +23,10 @@ Having started to use the code in more complex situations, and thinking more abo
 * Created separate `CreateDataFromDto`and `UpdateDataFromDto` methods as in DDD (and other situations) they need different code with different signatures. 
 * Changed the names/documentation of the inner DTO methods to show in what commands they were used in. This just makes it easier for the developer to work out what they need to override.
 
-### Next planned change
+### Simplification of Generic Service (see [release Beta5-2](https://github.com/JonPSmith/GenericServices/releases/tag/Beta5-2))
 As time goes on then the aim is to make GenericServices easier to use, and make room for other libraries. The next change will:
-* remove the `Action` methods so that GenericServices is just about database access. The action methods are about calling business processes and, while similar, they really belong in another library.
-* Some improvements on how DTOs and copied and the inclusion of the very helpful [DelegateDecompiler](https://github.com/hazzik/DelegateDecompiler). This should make copying complex classes to DTOs MUCH easier and save having to override DTO methods in many cases.
 * Create a GenericBase project with some of the common items in it. This is because I am developing a range of libraries for Security, Menus, Identity etc (sorry, these are not open-source).
+* remove the `Action` methods so that GenericServices is just about database access. The action methods are about calling business processes and, while similar, they really belong in another library.
+
+### To come (soon)
+* Some improvements on how DTOs and copied and the inclusion of the very helpful [DelegateDecompiler](https://github.com/hazzik/DelegateDecompiler). This should make copying complex classes to DTOs MUCH easier and save having to override DTO methods in many cases.
