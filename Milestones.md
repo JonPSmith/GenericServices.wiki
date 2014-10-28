@@ -28,5 +28,6 @@ As time goes on then the aim is to make GenericServices easier to use, and make 
 * Create a GenericBase project with some of the common items in it. This is because I am developing a range of libraries for Security, Menus, Identity etc (sorry, these are not open-source).
 * remove the `Action` methods so that GenericServices is just about database access. The action methods are about calling business processes and, while similar, they really belong in another library.
 
-### To come (soon)
+### To come (first version out 2014/10/28)
+The master branch has these changes in it, with Unit Tests. However it needs a bit of 'real-world' usage in an application I am working on before I will say its stable.
 * Some improvements on how DTOs and copied and the inclusion of the very helpful [DelegateDecompiler](https://github.com/hazzik/DelegateDecompiler). This should make copying complex classes to DTOs MUCH easier and save having to override DTO methods in many cases.
