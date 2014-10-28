@@ -5,7 +5,7 @@ GenericLibsBase configuration class, `GenericLibsBaseConfig` only contains one i
   - Property `Func<string, IGenericLogger> SetLoggerMethod` Providing a method of the required 
 signiture will allow logging to be accessed via `GetLogger(name)` method (see next).
 Typically you would set the logger something like this:
-<code>GenericServicesConfig.SetLoggerMethod = name => new Log4NetGenericLogger(name);</code>
+<code>GenericLibsBaseConfig.SetLoggerMethod = name => new Log4NetGenericLogger(name);</code>
   - `IGenericLogger GetLogger( string name)` This with create a logger with the name as
 given by the string. 
 
