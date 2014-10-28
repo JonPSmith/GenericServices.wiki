@@ -24,9 +24,10 @@ Having started to use the code in more complex situations, and thinking more abo
 * Changed the names/documentation of the inner DTO methods to show in what commands they were used in. This just makes it easier for the developer to work out what they need to override.
 
 ### Simplification of Generic Service (see [release Beta5-2](https://github.com/JonPSmith/GenericServices/releases/tag/Beta5-2))
-As time goes on then the aim is to make GenericServices easier to use, and make room for other libraries. The next change will:
-* Create a GenericBase project with some of the common items in it. This is because I am developing a range of libraries for Security, Menus, Identity etc (sorry, these are not open-source).
+As time goes on then the aim is to make GenericServices easier to use, and make room for other libraries. This release has the following major changes:
+* Create a GenericLibsBase project with some of the common items in it. This is because I am developing a range of libraries for Security, Menus, Identity etc (sorry, these are not open-source).
 * remove the `Action` methods so that GenericServices is just about database access. The action methods are about calling business processes and, while similar, they really belong in another library.
+* Refactor to make it very database centric, i.e. remove any code that was there for Actions and rename things to better reflect its focus on database methods.
 
 ### Improvements to Data-Dto mapping (first version out 2014/10/28)
 The master branch has these changes in it, with Unit Tests. However it needs a bit of 'real-world' usage in an application I am working on before I will say its stable.
