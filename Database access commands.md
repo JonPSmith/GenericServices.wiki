@@ -142,11 +142,19 @@ See CreateService/CreateServiceAsync for explanation of `ISuccessOrErrors` and `
 
 
 ##### DeleteService/DeleteAsyncService
-The delete service deletes a data item from the database using its primary key(s). 
+The delete services: 
+- `Delete' deletes a data item from the database using its primary key(s). 
+- 'DeleteWithRelationships' provides the developer with a function that is called with the entity to delete and allows it to remove any other entities that it likes. All the removes will be committed together so if one remove fails then all the deletes are rolled back.
 The commands are:
 
 - `ISuccessOrErrors Delete<T>( param object [] keys)` - sync
+- `ISuccessOrErrors DeleteWithRelationships<TEntity>(
+Func<IGenericServicesDbContext, TEntity, ISuccessOrErrors> removeRelationships,
+            params object[] key' - sync
 - `Task<ISuccessOrErrors> DeleteAsync<T>( param object [] keys)` - async
+- `Task<ISuccessOrErrors> DeleteWithRelationships<TEntity>(
+Func<IGenericServicesDbContext, TEntity, Taks<ISuccessOrErrors>> removeRelationshipsAsync,
+            params object[] key' - sync
 
 See CreateService/CreateServiceAsync for explanation of `ISuccessOrErrors`. 
 
