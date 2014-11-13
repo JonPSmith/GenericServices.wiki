@@ -23,3 +23,9 @@ Note: By default the SqlErrorDict contains two sql error codes, 547 (foreign key
 exceptions and turn them into errors.This property is used by GenericSecurity to catch
 permission errors.
   - `RealiseSingleException RealiseSingleExceptionMethod` Set this to your method. If not given then exceptions are not caught.
+
+### Control use of [DelegateDecompiler](https://github.com/hazzik/DelegateDecompiler)
+
+GenericServices supports the use of DelegateDecompiler to allow calculated properties to be added to EF data classes. 
+
+`UseDelegateDecompilerWhereNeeded` (Default false) If set to true then it will look at the TEntity class and any associated TEntity classes to see if any of its properties have the `[Computed]` attribute and will enable to use of .Decompile() in all data reads.
