@@ -32,3 +32,8 @@ As time goes on then the aim is to make GenericServices easier to use, and make 
 ### Improvements to Data-Dto mapping (first version out 2014/10/28)
 The master branch has these changes in it, with Unit Tests. However it needs a bit of 'real-world' usage in an application I am working on before I will say its stable.
 * Some improvements on how DTOs and copied and the inclusion of the very helpful [DelegateDecompiler](https://github.com/hazzik/DelegateDecompiler). This should make copying complex classes to DTOs MUCH easier and save having to override DTO methods in many cases.
+
+### [Release V1.0.0](https://github.com/JonPSmith/GenericServices/releases/tag/V1.0.0) (2014/12/23)
+The testing has gone well and the DelegateDecompiler guys have fixed various bugs. This is the first release of a non-beta version. It is stable and has been tested on a more complex database and come out very well - see [this article](https://www.simple-talk.com/dotnet/asp.net/using-entity-framework-with-an-existing-database--user-interface/) for more information. 
+
+Note: there is likely to be one more big change in the future as I hide some of the complexity. This is explained in the [V1.0.0 Release notes](https://github.com/JonPSmith/GenericServices/releases/tag/V1.0.0)
