@@ -11,8 +11,7 @@ All the commands support both synchronous (sync) and asynchronous (async) access
 * My article [The .NET 4.5 async/await feature in Promise and Practice](https://www.simple-talk.com/dotnet/.net-framework/the-.net-4.5-asyncawait-feature-in-promise-and-practice/)
 
 # Feedback errors/success
-The Create, Update and Delete methods in GenericServices provide useful information as to how their operation went. For instance it traps any validation errors found by EF and a small subset of SQL errors and returns them as human friendly strings. It also provides a human friendly confirmation message if the method was successful. This is done via a [ISuccessOrErrors](https://github.com/JonPSmith/GenericServices/blob/master/GenericLibsBase/ISuccessOrErrors.cs) class found the GenericLIbsBase. See ??? for more details.
+The Create, Update and Delete methods in GenericServices provide useful information as to how their operation went. For instance it traps any validation errors found by EF and a small subset of SQL errors and returns them as human friendly strings. It also provides a human friendly confirmation message if the method was successful. This is done via a [`ISuccessOrErrors`](https://github.com/JonPSmith/GenericServices/blob/master/GenericLibsBase/ISuccessOrErrors.cs) class found the GenericLibsBase. 
 
-The Detail method also returns a ISuccessOrErrors<class> which can catch if the specific item is missing. See ??? for more details of how it works.
-
+The Detail method also returns a [`ISuccessOrErrors<T>`](https://github.com/JonPSmith/GenericServices/blob/master/GenericLibsBase/Core/SuccessOrErrors.Generic.cs) which can catch if the specific item is missing. This can happen if another user deletes some data in between the time that a list of items appears on the screen this user clicks on a link that calls the DetailService.
 
