@@ -17,7 +17,7 @@
   * Why DTOs?
   * Basic use of DTOs
   * Complex use of DTOs
-  * Adding calculated properties
+  * Calculated properties
   * Nested DTOs
   * Handling composite keys
 * Virtual properties
