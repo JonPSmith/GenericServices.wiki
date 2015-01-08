@@ -5,7 +5,8 @@
 * Requirements
 
 **Data Access Commands**
-* [[ListService and DetailService]]
+* [[ListService]]
+* [[DetailService]]
 * [[CreateService]]
 * UpdateService
 * DeleteService
