@@ -1,5 +1,5 @@
 ## Configuration of GenericLibsBase
-GenericLibsBase configuration class, `GenericLibsBaseConfig` only contains one item, and that is the logger setup.
+GenericLibsBase configuration class, `GenericLibsBaseConfig` only contains one item, and that is the logger setup. **NOTE: This is not used by GenericServices so you can ignore it.**
 
 ### Logging items:  default is no logging.
   - Property `Func<string, IGenericLogger> SetLoggerMethod` Providing a method of the required 
