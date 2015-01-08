@@ -5,7 +5,7 @@ class you want returned by providing the type T.
 If T is the data class then it simply returns that. 
 If T is a DTO inherited from either `EfGenericDto` (sync) or `EfGenericDtoAsync` (async)
 then the data properties are copied over using a convention-based object-object mapping 
-(see [AutoMapper](http://automapper.org/)). This allows the data to be 'shaped'.
+(see [Introduction to Commands, Copying](https://github.com/JonPSmith/GenericServices/wiki/Introduction-to-Commands#the-database-to-dto-and-dto-to-database-copying)). This allows the data to be 'shaped'.
 See [DetailPostDto](https://github.com/JonPSmith/SampleMvcWebApp/blob/master/ServiceLayer/PostServices/Concrete/DetailPostDto.cs)
 for an example of this.
 The commands are:
