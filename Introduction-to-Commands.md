@@ -12,8 +12,8 @@ AutoMapper is really sophisticated with many options which you can read about in
 - **Match by name/Type**. If you have an `int` property in your databases class called `CustomerID` and another `int` property called `CustomerId` in your DTO then it will copy the data (see note below for exception).
 - **Flattening**. If a database class called `Product` has a relationship such that it can access a property by writing `ProductCategory.Name` then adding the same name without the full stop, i.e. `ProductCategoryName`, with the right type to the DTO will access that property.
 
-**NOTE:** When coping data from a DTO to a database class I have added an attribute called `[DoNotCopyBackToDatabase]` which stops that property in the DTO being copied back to the database. 
-**This is a very important attribute as you may not want certain properties updated by the user, e.g. MySalary!**.
+**NOTE:** When coping data from a DTO to a database class if a DTO property has the attribute called `[DoNotCopyBackToDatabase]` it will stop that property being copied back to the database class. 
+**This is a very important attribute as allows the developer to stop certain properties from being updated by the user, e.g. MySalary**. This is very similar to the `[Bind()]` control on MVC action parameters.
 
 # Feedback errors/success
 The Create, Update and Delete methods in GenericServices provide useful information as to how their operation went. For instance it traps any validation errors found by EF and a small subset of SQL errors and returns them as human friendly strings. It also provides a human friendly confirmation message if the method was successful. This is done via a [`ISuccessOrErrors`](https://github.com/JonPSmith/GenericServices/blob/master/GenericLibsBase/ISuccessOrErrors.cs) class found the GenericLibsBase. 
