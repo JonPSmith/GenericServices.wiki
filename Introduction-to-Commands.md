@@ -13,7 +13,7 @@ AutoMapper is really sophisticated with many options which you can read about in
 - **Flattening**. If a database class called `Product` has a relationship such that it can access a property by writing `ProductCategory.Name` then adding the same name without the full stop, i.e. `ProductCategoryName`, with the right type to the DTO will access that property.
 
 **NOTE:** When coping data from a DTO to a database class if a DTO property has the attribute called `[DoNotCopyBackToDatabase]` it will stop that property being copied back to the database class. 
-**This is a very important attribute as allows the developer to stop certain properties from being updated by the user, e.g. MySalary**. This is very similar to the `[Bind()]` control on MVC action parameters.
+**This is a very important attribute as allows the developer to stop certain properties from being updated by the user, e.g. MySalary**. This provides a similar capability to the `[Bind()]` attribute on MVC action parameters.
 
 # Feedback errors/success
 The Create, Update and Delete methods in GenericServices provide useful information as to how their operation went. For instance it traps any validation errors found by EF and a small subset of SQL errors and returns them as human friendly strings. It also provides a human friendly confirmation message if the method was successful. This is done via a [`ISuccessOrErrors`](https://github.com/JonPSmith/GenericServices/blob/master/GenericLibsBase/ISuccessOrErrors.cs) class found the GenericLibsBase. 
