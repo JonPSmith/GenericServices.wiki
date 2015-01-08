@@ -9,7 +9,7 @@ Each command, apart from Delete, can work with either a database (EF) classes or
 We use [AutoMapper's projection method](https://github.com/AutoMapper/AutoMapper/wiki/Projection) to do the database-to-DTO or DTO-to-database using LINQ. This uses a convention-based mapping that tries to link up by name and type. 
 
 AutoMapper is really sophisticated with many options which you can read about in the [AutoMapper Wiki](https://github.com/AutoMapper/AutoMapper/wiki). However to save you time I will list the ones that I use the most:
-- **Match by name/Type**. If you have a property in your databases class called `CustomerID` and another property called `CustomerId` in your DTO with a compatible type then it will normally copy the data.
+- **Match by name/Type**. If you have an `int` property in your databases class called `CustomerID` and another `int` property called `CustomerId` in your DTO then it will copy the data (see note below for exception).
 - **Flattening**. If a database class called `Product` has a relationship such that it can access a property by writing `ProductCategory.Name` then adding the same name without the full stop, i.e. `ProductCategoryName`, with the right type to the DTO will access that property.
 
 **NOTE:** When coping data from a DTO to a database class I have added an attribute called `[DoNotCopyBackToDatabase]` which stops that property in the DTO being copied back to the database. 
