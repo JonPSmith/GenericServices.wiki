@@ -11,11 +11,28 @@
 * [[CreateService]]
 * UpdateService
 * DeleteService
-* Adding calculated properties
-* Handling composite keys
 
 **Data Transfer Objects (DTOs)**
-* Why DTOs?
-* Basic use of DTOs
-* DTOs and calculated properties
+* Overview 
+  * Why DTOs?
+  * Basic use of DTOs
+  * Complex use of DTOs
+  * Adding calculated properties
+  * Nested DTOs
+  * Handling composite keys
+* Virtual properties
+  * SupportedFunctions
+  * DataItemName
+  * ForceNeedDecompile
+  * AssociatedDtoMapping(s)
+  * AddedDatabaseToDtoMapping
+* Virtual methods
+  * SetupSecondaryData
+  * ListQueryUntracked
+  * GetDataUntracked
+  * FindItemTrackedForUpdate
+  * CreateDataFromDto
+  * UpdateDataFromDto
+  * DetailDtoFromDataIn
+
 
