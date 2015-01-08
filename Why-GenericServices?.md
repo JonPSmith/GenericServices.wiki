@@ -26,7 +26,7 @@ With any library there comes a point where it doesn't quite do what you need. Ge
 * **It is well test and documented.**
 As well as over 250 Unit Tests I have developed two sample implementations of a MVC application - one fairly simple and one on a more complex database. 
 
-# Where would you use it?
+# Where would you use GenericServices?
 GenericServices is aimed at Web/Mobile applications where you have what is called a 'disconnected state' between each call, i.e. each HTTP/REST call does not retain a state. This lack of state makes for a few issues not found in windows applications which GenericServices needs to deal with.
 
 All my examples are using [ASP.NET MVC](http://www.asp.net/mvc), which is the recommended way of developing Web UI/RESTful interfaces. I have not tried it with ASP.NET web forms or WCF - it should work but it might not be so useful in something like web forms. 
