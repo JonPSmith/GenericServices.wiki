@@ -2,7 +2,7 @@
 * [[Why GenericServices?]]
 * Architecture Overview
 * Example Web site
-* Requirements
+* Step by step setup
 
 **Data Access Commands**
 * [[Introduction to Commands]]
@@ -11,28 +11,16 @@
 * [[CreateService]]
 * UpdateService
 * DeleteService
+* Calculated properties (part1)
 
 **Data Transfer Objects (DTOs)**
-* Overview 
-  * Why DTOs?
-  * Basic use of DTOs
-  * Complex use of DTOs
-  * Calculated properties
-  * Nested DTOs
-  * Handling composite keys
-* Virtual properties
-  * SupportedFunctions
-  * DataItemName
-  * ForceNeedDecompile
-  * AssociatedDtoMapping(s)
-  * AddedDatabaseToDtoMapping
-* Virtual methods
+* Why DTOs?
+* Basic use of DTOs
+* Complex use of DTOs
   * SetupSecondaryData
-  * ListQueryUntracked
-  * GetDataUntracked
-  * FindItemTrackedForUpdate
-  * CreateDataFromDto
-  * UpdateDataFromDto
-  * DetailDtoFromDataIn
+* Calculated properties (part2)
+* Nested DTOs
+* Handling composite keys
+* Override database access
 
 
