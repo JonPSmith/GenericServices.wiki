@@ -2,7 +2,7 @@
 * [[Why GenericServices?]]
 * Architecture Overview
 * Example Web site
-* Step by step setup
+* Step by step guide
 
 **Data Access Commands**
 * [[Introduction to Commands]]
@@ -20,7 +20,8 @@
   * SetupSecondaryData
 * Calculated properties (part2)
 * Nested DTOs
-* Handling composite keys
 * Override database access
+* Handling composite keys
+
 
 
