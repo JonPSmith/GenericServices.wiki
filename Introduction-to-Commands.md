@@ -10,9 +10,10 @@ We use [AutoMapper's projection method](https://github.com/AutoMapper/AutoMapper
 
 AutoMapper is really sophisticated with many options which you can read about in the [AutoMapper Wiki](https://github.com/AutoMapper/AutoMapper/wiki). However to save you time I will list the ones that I use the most:
 - **Match by name/Type**. If you have an `int` property in your databases class called `CustomerID` and another `int` property called `CustomerId` in your DTO then it will copy the data (see note below for exception).
-- **Flattening**. If a database class called `Product` has a relationship such that it can access a property by writing `ProductCategory.Name` then adding the same name without the full stop, i.e. `ProductCategoryName`, with the right type to the DTO will access that property.
+- [**Flattening**](https://github.com/AutoMapper/AutoMapper/wiki/Flattening). If a database class called `Product` has a relationship such that it can access a property by writing `ProductCategory.Name` then adding the same name without the full stop, i.e. `ProductCategoryName`, with the right type to the DTO will access that property.
+- [**Aggregation**](https://github.com/AutoMapper/AutoMapper/wiki/Queryable-Extensions#aggregations). AutoMapper allows you some simple, but powerful aggregations, with the most useful being Count. If I have a property called `Orders`, which is a collection of all orders placed by a customer then having a property called `OrdersCount` in the DTO will return the number of orders.
 
-**NOTE:** When coping data from a DTO to a database class if a DTO property has the attribute called `[DoNotCopyBackToDatabase]` it will stop that property being copied back to the database class. 
+**NOTE:** When coping data from a DTO to a database class if a DTO property has the GenericServices attribute called `[DoNotCopyBackToDatabase]` that property will NOT be copied back to the database class. 
 **This is a very important attribute as allows the developer to stop certain properties from being updated by the user, e.g. MySalary**. This provides a similar capability to the `[Bind()]` attribute on MVC action parameters.
 
 # Feedback errors/success
