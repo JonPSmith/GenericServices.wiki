@@ -1,6 +1,6 @@
 ### DTO-to-data and data-to-DTO copying
 
-GenericServices uses [AutoMapper's projection method](https://github.com/AutoMapper/AutoMapper/wiki/Projection) to do the database-to-DTO or DTO-to-database using LINQ. This uses a convention-based mapping that tries to link up by name and type. 
+GenericServices uses [AutoMapper's projection method](https://github.com/AutoMapper/AutoMapper/wiki/Projection) to do the database-to-DTO or DTO-to-database copying of data. AutoMapper uses a convention-based mapping that tries to link up by name and type. 
 
 AutoMapper is really sophisticated with many options which you can read about in the [AutoMapper Wiki](https://github.com/AutoMapper/AutoMapper/wiki). However to save you time I will list the ones that are  most useful:
 - **Match by name/Type**. If you have an `int` property in your databases class called `CustomerID` and another `int` property called `CustomerId` in your DTO then it will copy the data (see note below for exception).
