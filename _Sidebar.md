@@ -11,17 +11,15 @@
 * [[CreateService]]
 * UpdateService
 * DeleteService
-* Calculated properties (part1)
+* Calculated properties
 
 **Data Transfer Objects (DTOs)**
 * Why DTOs?
+* [DTO<->data copying]
 * Basic use of DTOs
 * Complex use of DTOs
   * SetupSecondaryData
-* Calculated properties (part2)
 * Nested DTOs
 * Override database access
 * Handling composite keys
-
-
 
