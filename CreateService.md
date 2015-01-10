@@ -43,6 +43,8 @@ If the status is not valid then the command calls `SetupSecondaryData`
 to ensure any secondary properties needed to create the item are set 
 (see CreateSetupServices above on why this is called).
 
+**Note:** when a new entry is created then the primary key(s) of the created are filled in. If it is a direct create then EF does that. If it is a create via a DTO then the primary key(s) of the main database class, i.e. the database class mentioned in the EfGenericDto/EfGenericDtoAsync definition, are copied back into the DTO. This is useful if you want to hand on the primary key(s) of the newly created entry to another part of the program. (See example ???)
+
 One other command exists in the DTO version, called `ResetDto( dto)`. 
 This should be called if there any model errors as, if required, it calls `SetupSecondaryData`
 to ensure any secondary properties needed to create the item are set. See beginning of `Create` action in [PostsController](https://github.com/JonPSmith/SampleMvcWebApp/blob/master/SampleWebApp/Controllers/PostsController.cs) 
