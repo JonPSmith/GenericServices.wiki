@@ -15,7 +15,7 @@
 
 **Data Transfer Objects (DTOs)**
 * Why DTOs?
-* [DTO<->data copying]
+* [DTO data copying]
 * Basic use of DTOs
 * Complex use of DTOs
   * SetupSecondaryData
