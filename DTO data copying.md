@@ -22,18 +22,22 @@ protected override Action<IMappingExpression<Product, ListProductDto>> AddedData
     get
     {
         return m => m.ForMember(d => d.IsOnSale,
-            opt => opt.MapFrom(c => c.SellStartDate < _today && (_today <= (c.SellEndDate ?? _today))));
+            opt => opt.MapFrom(c => 
+                       c.SellStartDate < _today 
+                    && (_today <= (c.SellEndDate ?? _today))));
     }
 }
 ```
 
 In this case there is only one `.ForMember` method, but they can be chained, e.g. 
 ```C#
-protected override Action<IMappingExpression<Post, PostSpecialMappingDto>> AddedDatabaseToDtoMapping
+protected override Action<IMappingExpression<Post, PostSpecialMappingDto>> 
+    AddedDatabaseToDtoMapping
 {
-    get { return m => m.ForMember(p => p.Bigger, 
-                                  opt => opt.MapFrom(x => x.SomeProp > localVariable))
-                       .ForMember(p => p.Smaller, 
-                                  opt => opt.MapFrom(x => x.SomeProp < anotherLocalVariable)); }
+    get { return 
+          m => m.ForMember(p => p.Bigger, 
+                    opt => opt.MapFrom(x => x.SomeProp > localVariable))
+                .ForMember(p => p.Smaller, 
+                    opt => opt.MapFrom(x => x.SomeProp < anotherLocalVariable)); }
 }
 ```
