@@ -23,8 +23,8 @@ protected override Action<IMappingExpression<Product, ListProductDto>> AddedData
     {
         return m => m.ForMember(d => d.IsOnSale,
             opt => opt.MapFrom(c => 
-                       c.SellStartDate < _today 
-                    && (_today <= (c.SellEndDate ?? _today))));
+                       c.SellStartDate < _today &&
+                       (_today <= (c.SellEndDate ?? _today))));
     }
 }
 ```
