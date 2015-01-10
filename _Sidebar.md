@@ -9,8 +9,8 @@
 * [[ListService]]
 * [[DetailService]]
 * [[CreateService]]
-* UpdateService
-* DeleteService
+* [[UpdateService]]
+* [[DeleteService]]
 * Calculated properties
 
 **Data Transfer Objects (DTOs)**
