@@ -5,17 +5,6 @@ Each command, apart from Delete, can work with either a database (EF) classes or
 * If the given type inherits from GenericDTO/GenericDTOAsync then it will do certain transformations on the data. See [PostsController](https://github.com/JonPSmith/SampleMvcWebApp/blob/master/SampleWebApp/Controllers/PostsController.cs) for example of using DTO with commands.
 * Otherwise it assumes the given type is a database (EF) class and then directly accesses that data. See [TagsController](https://github.com/JonPSmith/SampleMvcWebApp/blob/master/SampleWebApp/Controllers/TagsController.cs) for example of direct access to database class.
 
-# The database-to-DTO and DTO-to-database copying
-We use [AutoMapper's projection method](https://github.com/AutoMapper/AutoMapper/wiki/Projection) to do the database-to-DTO or DTO-to-database using LINQ. This uses a convention-based mapping that tries to link up by name and type. 
-
-AutoMapper is really sophisticated with many options which you can read about in the [AutoMapper Wiki](https://github.com/AutoMapper/AutoMapper/wiki). However to save you time I will list the ones that I use the most:
-- **Match by name/Type**. If you have an `int` property in your databases class called `CustomerID` and another `int` property called `CustomerId` in your DTO then it will copy the data (see note below for exception).
-- [**Flattening**](https://github.com/AutoMapper/AutoMapper/wiki/Flattening). If a database class called `Product` has a relationship such that it can access a property by writing `ProductCategory.Name` then adding the same name without the full stop, i.e. `ProductCategoryName`, with the right type to the DTO will access that property.
-- [**Aggregation**](https://github.com/AutoMapper/AutoMapper/wiki/Queryable-Extensions#aggregations). AutoMapper allows you some simple, but powerful aggregations, with the most useful being Count. If I have a property called `Orders`, which is a collection of all orders placed by a customer then having a property called `OrdersCount` in the DTO will return the number of orders.
-
-**NOTE:** When coping data from a DTO to a database class if a DTO property has the GenericServices attribute called `[DoNotCopyBackToDatabase]` that property will NOT be copied back to the database class. 
-**This is a very important attribute as allows the developer to stop certain properties from being updated by the user, e.g. MySalary**. This provides a similar capability to the `[Bind()]` attribute on MVC action parameters.
-
 # Feedback errors/success
 The Create, Update and Delete methods in GenericServices provide useful information as to how their operation went. For instance it traps any validation errors found by EF and a small subset of SQL errors and returns them as human friendly strings. It also provides a human friendly confirmation message if the method was successful. This is done via a [`ISuccessOrErrors`](https://github.com/JonPSmith/GenericServices/blob/master/GenericLibsBase/ISuccessOrErrors.cs) class found the GenericLibsBase. 
 
