@@ -1,6 +1,6 @@
 Generic Services is a .NET class library to help build a Service Layer, sometimes called the Application layer. This is a assembly in your final application that acts as a facard/adapter between your data service layers and your User Interface or HTTP service. Its aim is to make the creation of the service layer simple while providing robust implementations of standard database. 
 
-## What inspired GenericServices?
+### What inspired GenericServices?
 This project was inspired by my experience of building complex analysis, modelling and data visualisation web applications which had both a MVC razor UI and a RESTful API (see [Spatial Modeller](http://selectiveanalytics.com/about-us/spatial-modeller/)). This project has some very complex data in the business and database that needed to be shaped/transformed when it got to the presentation level. 
 I found the Service Layer, plus [Data Transfer Objects - DTOs](http://msdn.microsoft.com/en-us/magazine/ee236638.aspx) is the best way to solve this mismatch. 
 
@@ -26,7 +26,7 @@ With any library there comes a point where it doesn't quite do what you need. Ge
 * **It is well test and documented.**
 As well as over 250 Unit Tests I have developed two sample implementations of a MVC application - one fairly simple and one on a more complex database. 
 
-# Where would you use GenericServices?
+### Where would you use GenericServices?
 GenericServices is aimed at Web/Mobile applications where you have what is called a 'disconnected state' between each call, i.e. each HTTP/REST call does not retain a state. This lack of state makes for a few issues not found in windows applications which GenericServices needs to deal with.
 
 All my examples are using [ASP.NET MVC](http://www.asp.net/mvc), which is the recommended way of developing Web UI/RESTful interfaces. I have not tried it with ASP.NET web forms or WCF - it should work but it might not be so useful in something like web forms. 
