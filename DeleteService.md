@@ -16,9 +16,10 @@ then the List property `Errors` contains a list of errors. Typical errors are:
 ## DeleteWithRelationships
 There are a very small number of cases where you need delete to do a bit more. They are rare but here are two I have come across.
 
-* The database item has relationships which needs deleting with this entry, but a cascade delete has not been set. This is rare (possibly a database design fault), but I have come across this.
-* You want to do your own checking on whether this entry is really allowed to be deleted. 
-
+* In one database the deletion of a order line item required the total order value column on the lined sales order to be updated, which needed some extra code added.
+* You may want to do your own checking, or message, on whether this entry is really allowed to be deleted.
+* The database item you wish to delete may have relationships which needs deleting with this entry, but a cascade delete has not been set. This is rare (possibly a database design fault), but I have come across this.
+ 
 The two commands are:
 
 - `Func<IGenericServicesDbContext, TEntity, ISuccessOrErrors> removeRelationships,
