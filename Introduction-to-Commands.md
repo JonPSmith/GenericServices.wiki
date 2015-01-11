@@ -5,10 +5,14 @@ Each command, apart from Delete, can work with either a database (EF) classes or
 * If the given type inherits from GenericDTO/GenericDTOAsync then it will do certain transformations on the data. See [PostsController](https://github.com/JonPSmith/SampleMvcWebApp/blob/master/SampleWebApp/Controllers/PostsController.cs) for example of using DTO with commands.
 * Otherwise it assumes the given type is a database (EF) class and then directly accesses that data. See [TagsController](https://github.com/JonPSmith/SampleMvcWebApp/blob/master/SampleWebApp/Controllers/TagsController.cs) for example of direct access to database class.
 
-### Feedback errors/success
-The Create, Update and Delete methods in GenericServices provide useful information as to how their operation went. For instance it traps any validation errors found by EF and a small subset of SQL errors and returns them as human friendly strings. It also provides a human friendly confirmation message if the method was successful. This is done via a [`ISuccessOrErrors`](https://github.com/JonPSmith/GenericServices/blob/master/GenericLibsBase/ISuccessOrErrors.cs) interface/class found the GenericLibsBase. 
+### Use of status feedback
+Nearly all the commands apart from `ListService` return some sort of status. If the method is successful the property `.IsValid` is true and the property `SuccessMessage` has a confirmation message. 
+If the property `.IsValid` is false then the List property `Errors` contains a list of errors. 
+This is done via a [`ISuccessOrErrors`](https://github.com/JonPSmith/GenericServices/blob/master/GenericLibsBase/ISuccessOrErrors.cs) interface/class found the GenericLibsBase. 
 
-The `DetailService` and `UpdateSetupService` methods also returns a [`ISuccessOrErrors<T>`](https://github.com/JonPSmith/GenericServices/blob/master/GenericLibsBase/Core/SuccessOrErrors.Generic.cs) which can catch if the specific item is missing. This can happen if another user deletes some data in between the time that a list of items appears on the screen this user clicks on a link that calls the `DetailService` or `UpdateSetupService`. If this is unlikely to happen you can ignore the result, but if this error happens the result will be null.
+* The Create, Update and Delete methods in GenericServices provide useful information as to how their operation went. For instance it traps any validation errors found by EF and a small subset of SQL errors and returns them as human friendly strings. It also provides a human friendly confirmation message if the method was successful. 
+
+* The `DetailService` and `UpdateSetupService` methods also returns a [`ISuccessOrErrors<T>`](https://github.com/JonPSmith/GenericServices/blob/master/GenericLibsBase/Core/SuccessOrErrors.Generic.cs) which can catch if the specific item is missing. This can happen if another user deletes some data in between the time that a list of items appears on the screen this user clicks on a link that calls the `DetailService` or `UpdateSetupService`. If this is unlikely to happen you can ignore the result, but if this error happens the result will be null.
 
 ### Sync/Async support
 All the commands support both synchronous (sync) and asynchronous (async) access to the data. Async has become fairly easy since .NET 4.5 and provides better scalability for web applications. Examples are:
