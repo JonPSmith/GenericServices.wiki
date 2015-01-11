@@ -15,7 +15,6 @@ The commands are:
 
 **Notes:**
 * The direct version of the `GetDetail` will only return the specific class and no includes can be added. If you wish to access related tables that the class links to then you should use the DTO version which gives you much more control. (You could place a `virtual` on the related class/table, but that isn't very efficient so we do not recommend it).
-* The returns status (see [Introduction to Commands, Feedback](https://github.com/JonPSmith/GenericServices/wiki/Introduction-to-Commands#feedback-errorssuccess) for explanation) contains any errors caused by missing data 
-(or sql security errors if GenericSecurity is used). 
+* The returns status (see [Introduction to Commands, Feedback](https://github.com/JonPSmith/GenericServices/wiki/Introduction-to-Commands#feedback-errorssuccess) for explanation) contains any errors caused by missing data (or sql security errors if GenericSecurity is used). 
 If there is an error then the result will be a new, empty class. This may throw an error
 somewhere else due to not filled in items, so checking the status is best.
