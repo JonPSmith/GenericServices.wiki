@@ -13,7 +13,7 @@ then the List property `Errors` contains a list of errors. Typical errors are:
 * "Could not delete entry as it was not in the database. Could it have been deleted by someone else?"  
 * A foreign key violation, i.e. you tried to delete something that another table row was pointing to. This gives the error "This operation failed because another data entry uses this entry."
 
-## DeleteWithRelationships
+## DeleteWithRelationships (sync and async)
 There are a very small number of cases where you need delete to do a bit more. They are rare but here are two I have come across.
 
 * In one database the deletion of a order line item required the total order value column on the lined sales order to be updated, which needed some extra code added.
