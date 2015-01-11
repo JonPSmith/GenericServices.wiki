@@ -1,6 +1,6 @@
 **Introduction/Overview**
 * [[Why GenericServices?]]
-* Architecture Overview
+* [[Architecture Overview]]
 * Example Web site
 * Step by step guide
 
