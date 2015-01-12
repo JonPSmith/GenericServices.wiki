@@ -1,10 +1,16 @@
 GenericServices is here to help you build a [Service Layer](http://martinfowler.com/eaaCatalog/serviceLayer.html), sometime called an Application Layer, in your application. I explain why this is useful in the [following section](https://github.com/JonPSmith/GenericServices/wiki/Why-GenericServices%3F#why-is-the-service-layer-so-useful) in the in Why GenericServices? page.
 
-### Full description of the recommend architecture
+### Full description of the recommended architecture
 
 In my Simple-Talk article [Using Entity Framework with an Existing Database: User Interface](https://www.simple-talk.com/dotnet/asp.net/using-entity-framework-with-an-existing-database--user-interface/) I explain in detail the sort of application architecture that GenericServices is designed to work in. I recommend anyone who wants a good understanding of GenericServices to read that article.
 
-### Short version of the recommend architecture
+You can also get a good idea of the architecture by looking at the [[Example Web Site]] information.
+
+### Short version of the recommended architecture
+
+Here is a diagram of the recommended architecture with a short description afterwards
+
+![GenericServices recommended architecture](http://www.thereformedprogrammer.net/?p=392) 
 
 1. **Data Layer:** sometimes called the Infrastructure Layer, or Persistence Layer. This deals with the reading and writing data to the database using EF. It should provide IQueryable versions of each table/class for reading. 
 2. **Business Layer.** This will contain all the business logic that goes beyond simple read/write of data. The Business Layer accesses the database via the data layer, using either EF commands directly or some form of Repository/UnitOfWork pattern. *See my blog article [Is the Repository pattern useful with Entity Framework?](http://www.thereformedprogrammer.net/is-the-repository-pattern-useful-with-entity-framework/) for my views on that.*
