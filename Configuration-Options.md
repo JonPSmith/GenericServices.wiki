@@ -6,7 +6,7 @@ Note that the default GenericServicesConfig should be suitable for most applicat
 
 ## List of properties/commands
 
-### SqlErrorDict for catching SQL errors
+### Dictionary for catching SQL errors
 When writing to the database SQL validates the data in various ways defined by the database. Normally any error at this level would cause an Exception. However in GenericServices we provide a way to catch specific SQL errors that we are able to report in a useful way. Please see the section called *DbUpdateException during SaveChanges* in my Simple-Talk article [Catching Bad Data in Entity Framework](https://www.simple-talk.com/dotnet/.net-framework/catching-bad-data-in-entity-framework/).
 
 This is implemented by having the `SaveChangesWithChecking()` method, which is used inside all the GenericService methods for committing changes to the database, catch any `SqlException` errors and checking them against the codes in the `SqlErrorDict`. If codes are present it returns the associated error message. If not then it lets the exception ripple up as normal.
