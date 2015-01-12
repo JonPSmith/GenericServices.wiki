@@ -30,4 +30,6 @@ permission errors.
 
 GenericServices supports the use of DelegateDecompiler to allow calculated properties to be added to EF data classes. 
 
-`UseDelegateDecompilerWhereNeeded` (Default false) If set to true then it will look at the TEntity class and any associated TEntity classes to see if any of its properties have the `[Computed]` attribute and will enable to use of .Decompile() in all data reads.
+`UseDelegateDecompilerWhereNeeded` (Default true) If set to true then it will look at the TEntity class and any associated TEntity classes to see if any of its properties have the `[Computed]` attribute and will enable to use of `.DecompileAsync()` in all data reads.
+
+If set to false then GenericServices will not check for `[Computed]` attribute in TEntity classes. However you can manually force the use of `.DecompileAsync()` by overriding the `ForceNeedDecompile` in the DTO and setting it to true.
