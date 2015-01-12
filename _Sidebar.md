@@ -11,8 +11,8 @@
 * [[CreateService]]
 * [[UpdateService]]
 * [[DeleteService]]
-* Configuration Options
-* Calculated properties
+* [[Configuration Options]]
+* [[Calculated properties]]
 
 **Data Transfer Objects (DTOs)**
 * Why DTOs?
