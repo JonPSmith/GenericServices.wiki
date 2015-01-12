@@ -1,12 +1,17 @@
 The primary job that GenericServices does is standardise the interface between the User Interface (UI) and the database using Entity Framework (EF). GenericServices provides commands for List, Detail, Create, Update and Delete of data. All the commands apart from Delete can work either directly with the database (EF) classes or via [Data Transfer Objects - DTOs](http://msdn.microsoft.com/en-us/magazine/ee236638.aspx).
 
 ### Direct or indirect data access via a DTO 
-Each command, apart from Delete, can work with either a database (EF) classes or a DTO. The commands work out whether the type/class you provided is one or the other of these and takes appropriate action. 
-* If the given type inherits from GenericDTO/GenericDTOAsync then it will do certain transformations on the data. See [PostsController](https://github.com/JonPSmith/SampleMvcWebApp/blob/master/SampleWebApp/Controllers/PostsController.cs) for example of using DTO with commands.
+Each command, apart from Delete, can work with either a database (EF) classes or a DTO. See the section called [[Why DTOs?]] to hear why DTOs are so useful.
+
+The commands work out whether the type/class you provided is one or the other of these and takes appropriate action. 
+* If the given type inherits from EfGenericDTO/EfGenericDTOAsync then it will do certain transformations on the data. See [PostsController](https://github.com/JonPSmith/SampleMvcWebApp/blob/master/SampleWebApp/Controllers/PostsController.cs) for example of using DTO with commands.
 * Otherwise it assumes the given type is a database (EF) class and then directly accesses that data. See [TagsController](https://github.com/JonPSmith/SampleMvcWebApp/blob/master/SampleWebApp/Controllers/TagsController.cs) for example of direct access to database class.
 
 ### Use of status feedback
-Nearly all the commands apart from `ListService` return some sort of status. If the method is successful the property `.IsValid` is true and the property `SuccessMessage` has a confirmation message. 
+GenericServices tries to provide superior error checking and reporting back to the user. It does this by validating and then catching any errors at each level in the system and feeding them back in a human readable form, or if successful it provides an appropriate success message. For a full review of all the validation levels available to the developer I recommend you read my Simple-Talk article
+[Catching Bad Data in Entity Framework](https://www.simple-talk.com/dotnet/.net-framework/catching-bad-data-in-entity-framework/).
+ 
+All commands, apart apart from `ListService` return a status class. If the method is successful the property `.IsValid` is true and the property `SuccessMessage` has a confirmation message. 
 If the property `.IsValid` is false then the List property `Errors` contains a list of errors. 
 This is done via a [`ISuccessOrErrors`](https://github.com/JonPSmith/GenericServices/blob/master/GenericLibsBase/ISuccessOrErrors.cs) interface/class found the GenericLibsBase. 
 
