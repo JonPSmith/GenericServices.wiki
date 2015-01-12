@@ -15,7 +15,7 @@ AutoMapper is really sophisticated with many options which you can read about in
 Calculated properties, like `public string FullName { get { return FirstName + " " + LastName ; } }` are normally done by using the `[Computed]` attribute and the DelegateDecompiler option (see [[Calculated Properties]]). However there are reasons why you may not want to, or be able to use the DelegateDecompiler option. They are:
 
 1. There are a few cases which the DelegateDecompiler cannot handle, such as parameters that need a external variable, e.g. a comparison with some user-provided variable. 
-2. You have decided that you do not want to use the DelegateDecompiler as it may interfere with your business logic, i.e. you need to add the `.DecompileAsync()` method to anywhere you access a class with a `[Computed]` parameter in it.
+2. You have decided that you do not want to use the DelegateDecompiler as it may interfere with your business logic, i.e. you may need to add the `.DecompileAsync()` method to EF accesses that use that a `[Computed]` parameter. Not very likely, but you might have some reason you don't want to use the DelegateDecompiler.
 
 In these cases AutoMapper's `.ForMember` mapping can to be used. The EfGenericDto/EfGenericDtoAsync classes provides a property called `AddedDatabaseToDtoMapping` which can be overridden to add `.ForMember` LINQ statements that will fill in given property. Below is an example which sets the property `IsOnSale` to true using a local variable called `_today` which has been set to `DateTime.Now` when the DTO was created.
 
