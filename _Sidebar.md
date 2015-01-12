@@ -4,7 +4,7 @@
 * Example Web site
 * Step by step guide
 
-**GenericService Commands**
+**List of Commands**
 * [[Introduction to Commands]]
 * [[ListService]]
 * [[DetailService]]
