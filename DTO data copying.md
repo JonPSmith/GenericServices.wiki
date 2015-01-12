@@ -10,7 +10,7 @@ AutoMapper is really sophisticated with many options which you can read about in
 **NOTE:** When coping data from a DTO to a database class if a DTO property has the GenericServices attribute called `[DoNotCopyBackToDatabase]` that property will NOT be copied back to the database class. 
 **This is a very important attribute as allows the developer to stop certain properties from being updated by the user, e.g. MySalary**. This provides a similar capability to the `[Bind()]` attribute on MVC action parameters.
 
-### Handling special calculated properties
+### Using AutoMapper for calculated properties
 
 Calculated properties, like `public string FullName { get { return FirstName + " " + LastName ; } }` are normally done by using the `[Computed]` attribute and the DelegateDecompiler option (see [[Calculated Properties]]). However there are reasons why you may not want to, or be able to use the DelegateDecompiler option. They are:
 
