@@ -4,7 +4,7 @@
 * Example Web site
 * Step by step guide
 
-**Data Access Commands**
+**GenericService Commands**
 * [[Introduction to Commands]]
 * [[ListService]]
 * [[DetailService]]
