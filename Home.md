@@ -1,17 +1,13 @@
 ## Welcome to the GenericServices wiki!
 
 
-# Currently being updated. Please check back in a few days
+# Currently being updated. 
 
-Please see the [readme.md file](https://github.com/JonPSmith/GenericServices/blob/master/README.md) for a general introduction on what GenericServices is all about.
+As you will see from the sidebar not all of the documentation has been written. This is an ongoing process around my other work.
 
-This wiki contains:
-* Documentation on the methods and usage
-* The configuration options (optional)
-* Milestones in its development, including any planned changes
+However the key parts are there, but more will be coming when I have time. 
 
-Note: At the moment GenericServices is at a pre-release stage and the signatures of the various methods and properties are still changing.
-
+Please feel free to suggest items that are needed and also any errors in the documentation or code. 
 
 
 
