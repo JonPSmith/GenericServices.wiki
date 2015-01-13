@@ -1,8 +1,9 @@
 **Introduction/Overview**
 * [[Why GenericServices?]]
 * [[Architecture Overview]]
-* Example Web site
+* [[Example Web sites]]
 * Step by step guide
+* Dependency Injection
 
 **List of Commands**
 * [[Introduction to Commands]]
