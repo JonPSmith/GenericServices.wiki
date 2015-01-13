@@ -19,6 +19,8 @@ This is done via a [`ISuccessOrErrors`](https://github.com/JonPSmith/GenericServ
 
 * The `DetailService` and `UpdateSetupService` methods also returns a [`ISuccessOrErrors<T>`](https://github.com/JonPSmith/GenericServices/blob/master/GenericLibsBase/Core/SuccessOrErrors.Generic.cs) which can catch if the specific item is missing. This can happen if another user deletes some data in between the time that a list of items appears on the screen this user clicks on a link that calls the `DetailService` or `UpdateSetupService`. If this is unlikely to happen you can ignore the result, but if this error happens the result will be null.
 
+**Note:** The status success message and some of the error messages use the name of the class type in it, e.g. for a successful update of the class `Person` you would get the message *"Successfully updated Person."*. You can change the name used in DTO type accesses by overriding the property `DataItemName`. You cannot override the name in a direct access command on a database class.
+
 ### Sync/Async support
 All the commands support both synchronous (sync) and asynchronous (async) access to the data. Async has become fairly easy since .NET 4.5 and provides better scalability for web applications. Examples are:
 - Data class (Tag), sync [TagsController](https://github.com/JonPSmith/SampleMvcWebApp/blob/master/SampleWebApp/Controllers/TagsController.cs)
