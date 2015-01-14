@@ -12,7 +12,7 @@
 * [[CreateService]]
 * [[UpdateService]]
 * [[DeleteService]]
-* [[Helper Extensions]]
+* [[Support commands]]
 * [[Configuration Options]]
 * [[Calculated properties]]
 
