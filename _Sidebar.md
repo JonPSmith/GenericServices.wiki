@@ -5,13 +5,14 @@
 * Step by step guide
 * Dependency Injection
 
-**List of Commands**
+**Commands and options**
 * [[Introduction to Commands]]
 * [[ListService]]
 * [[DetailService]]
 * [[CreateService]]
 * [[UpdateService]]
 * [[DeleteService]]
+* [[Helper Extensions]]
 * [[Configuration Options]]
 * [[Calculated properties]]
 
