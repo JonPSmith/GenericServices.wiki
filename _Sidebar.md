@@ -7,12 +7,12 @@
 
 **Commands and options**
 * [[Introduction to Commands]]
-* [[ListService]]
-* [[DetailService]]
-* [[CreateService]]
-* [[UpdateService]]
-* [[DeleteService]]
-* [[Support commands]]
+  - [[ListService]]
+  - [[DetailService]]
+  - [[CreateService]]
+  - [[UpdateService]]
+  - [[DeleteService]]
+  - [[Support commands]]
 * [[Configuration Options]]
 * [[Calculated properties]]
 
