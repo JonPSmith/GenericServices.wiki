@@ -1,13 +1,4 @@
-Generic Services is a .NET class library to help build a [Service Layer](http://martinfowler.com/eaaCatalog/serviceLayer.html), sometimes called the Application layer. This is a assembly in your web application (see [[Architecture Overview]]) that acts as a facard/adapter between your data service layers and your User Interface or HTTP service. Its aim is to make the creation of the service layer simple while providing robust implementations of standard database. 
-
-### What inspired GenericServices?
-This project was inspired by my experience of building complex analysis, modelling and data visualisation web applications which had both a MVC razor UI and a RESTful API (see [Spatial Modeller](http://selectiveanalytics.com/about-us/spatial-modeller/)). This project has some very complex data in the business and database that needed to be shaped/transformed when it got to the presentation level. 
-I found the Service Layer, plus [Data Transfer Objects - DTOs](http://msdn.microsoft.com/en-us/magazine/ee236638.aspx) is the best way to solve this mismatch. 
-
-### Why is the Service Layer so useful? 
-I believe that in any reasonably complex application the data model should be defined by the business process/data and not by how the user wants to see the data (see [Domain-Driven Design](http://dddcommunity.org/learning-ddd/what_is_ddd/) for more about this type of approach). By adding a service layer plus DTOs to shape/transform the data we keep the data model focused solely on the business needs and therefore not allow the data model to be contaminated by features that are only used for display. The problem is that the Service Layer takes a lot of work to write, especially with all the mapping from data classes to DTOs. It's also boring to write.
-
-However when you look at the Service Layer it is filled with lots of code that is very similar, with just different data classes. That suggested that it was a prime candidate for building some sort of library to automate as much of this as possible. I therefore researched a number of approaches to solve this and finally came up with a solution using C#'s Generic classes. The result - the GenericServices library.
+Generic Services is a .NET class library to help build a [Service Layer](http://martinfowler.com/eaaCatalog/serviceLayer.html), sometimes called the Application layer. This is a assembly in your web application (see [[Architecture Overview]]) that acts as a facard/adapter between your data service layers and your User Interface or HTTP service. Its aim is to make the creation of the service layer simple while providing robust implementations of standard database.  
 
 ## What are the key benefits of GenericServices?
 Below I have listed the key features that I think GenericServices provides. They are:
