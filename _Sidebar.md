@@ -18,8 +18,8 @@
 * Key interfaces
   - [[IGenericServicesDbContext]]
   - [[ISuccessOrErrors]]
-* [[Configuration Options]]
 * [[Calculated properties]]
+* [[Configuration Options]]
 
 **Data Transfer Objects (DTOs)**
 * Why DTOs?
