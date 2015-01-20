@@ -1,6 +1,6 @@
 The **ListService** is used to return a list of items from the database. This is typically a set of properties that represent each row in a table and are often represented as a grid or table to the user.
 
-The ListService has one commands that returns an `IQueryable<>` list of the type T. Where T is either data class or DTO. If T is the data class then it simply returns that. 
+The ListService has one command that returns an `IQueryable<>` list of the type T. Where T is either data class or DTO. If T is the data class then it simply returns that. 
 If T is a DTO inherited from either EfGenericDto (sync) or EfGenericDtoAsync (async)
 then the data properties are copied over using a convention-based object-object mapping 
 (see [AutoMapper](http://automapper.org/)). This allows the data to be 'shaped'. 
