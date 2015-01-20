@@ -1,4 +1,4 @@
-[Dependency Injection](http://www.codeproject.com/Articles/25380/Dependency-Injection-with-Autofac) (DI) is a really helpful way of linking up different classes at run time. If you don't know about it then follow the link above or Google it, or ignore it as you can use GenericServices with it.
+[Dependency Injection](http://www.codeproject.com/Articles/25380/Dependency-Injection-with-Autofac) (DI) is a really helpful way of linking up different classes at run time. If you don't know about it then follow the link above or Google it, or ignore it as you can use GenericServices without it if you like - see [a unit test](https://github.com/JonPSmith/GenericServices/blob/master/Tests/UnitTests/Group08CrudServices/Test02PostsDirect.cs) for examples of that.
 
 However I really like DI and have come up with a really nice way to implement it in MVC. Therefore I spent some time making sure GenericServices worked well with DI. I will give you links to the key parts in [SampleMvcWedApp](http://samplemvcwebapp.net/) that makes GenericServices with with DI. 
 
