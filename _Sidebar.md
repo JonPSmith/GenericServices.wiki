@@ -2,6 +2,8 @@
 * [[Why GenericServices?]]
 * [[Architecture Overview]]
 * [[Example Web sites]]
+  - [Introduction/Basic web site]
+  - [Advanced/Complex web site]
 * Step by step guide
 * Dependency Injection
 
@@ -13,6 +15,9 @@
   - [[UpdateService]]
   - [[DeleteService]]
   - [[Support commands]]
+* Key interfaces
+  - [[IGenericServicesDbContext]]
+  - [[ISuccessOrErrors]]
 * [[Configuration Options]]
 * [[Calculated properties]]
 
