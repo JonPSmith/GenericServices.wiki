@@ -6,7 +6,7 @@ GenericServices is here to help you build a [Service Layer](http://martinfowler.
 
 In my Simple-Talk article [Using Entity Framework with an Existing Database: User Interface](https://www.simple-talk.com/dotnet/asp.net/using-entity-framework-with-an-existing-database--user-interface/) I explain in detail the sort of application architecture that GenericServices is designed to work in. I recommend anyone who wants a good understanding of GenericServices to read that article.
 
-You can also get a good idea of the architecture by looking at the [[Example Web Site]] information.
+You can also get a good idea of the architecture by looking at the example web sites listed at the top of the Wiki index.
 
 ### Short version of the recommended architecture
 
