@@ -15,6 +15,6 @@ If you look at the code for the [DetailPostDto.cs](https://github.com/JonPSmith/
 * [NewOrderDto.cs](https://github.com/JonPSmith/SampleMvcWebAppComplex/blob/master/ServiceLayer/OrdersServices/NewOrderDto.cs) - simply setting a dynamic variable.
 * [CreateLineItemDto.cs](https://github.com/JonPSmith/SampleMvcWebAppComplex/blob/master/ServiceLayer/OrdersServices/CreateLineItemDto.cs) - the DTO needed to grab the DbContext and `SetupSecondaryData` provides it.
 
-### What to do when you DO NOT need `SetupSecondaryData`
+### Turn off `SetupSecondaryData` call
 
 As a safety precaution the default `SetupSecondaryData` will throw an exception if called. That way I cannot forget it. If you don't need `SetupSecondaryData` then set you need to set the flag `DoesNotNeedSetup` in the `SupportedFunctions` property. See [CrudCustomerDto.cs](https://github.com/JonPSmith/SampleMvcWebAppComplex/blob/master/ServiceLayer/CustomerServices/CrudCustomerDto.cs) for an example.
