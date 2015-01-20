@@ -6,7 +6,6 @@
 * Dependency Injection
 
 **Live example web sites**
-See GenericServices running in real code
 * [Introduction/Basic web site](http://samplemvcwebapp.net/)
 * [Advanced/Complex web site](http://complex.samplemvcwebapp.net/)
 
