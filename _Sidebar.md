@@ -24,10 +24,10 @@
 
 **Data Transfer Objects (DTOs)**
 * [[DTO data copying]]
-* Basic use of DTOs
+* [[Basic use of DTOs]]
 * Complex use of DTOs
-  * SetupSecondaryData
-* Nested DTOs
-* Override database access
-* Handling composite keys
+  * [[SetupSecondaryData]]
+  * [[Nested DTOs]]
+  * [[Override database access]]
+  * [[Handling composite keys]]
 
