@@ -26,7 +26,7 @@
 * [[DTO data copying]]
 * [[Basic use of DTOs]]
 * Complex use of DTOs
-  * [[Providing extra data]]
+  * [Providing extra data](SetupSecondaryData)
   * [[Nested DTOs]]
   * [[Override database access]]
   * [[Handling composite keys]]
