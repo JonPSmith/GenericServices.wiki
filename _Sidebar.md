@@ -2,8 +2,8 @@
 * [[Why GenericServices?]]
 * [[Architecture Overview]]
 * [[Example Web sites]]
-  - [Introduction/Basic web site]
-  - [Advanced/Complex web site]
+  - [Basic example site]
+  - [Advanced example site]
 * Step by step guide
 * Dependency Injection
 
