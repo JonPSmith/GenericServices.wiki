@@ -4,7 +4,7 @@ All the GenericServices methods, like [[ListService]], have a common constructor
 public xxxService(IGenericServicesDbContext db)
 ```
 
-The `IGenericServicesDbContext` interface conforms to the basic Entity Framework DbContext, so for this to work you need to add the `IGenericServicesDbContext` to your DbContext, i.e. 
+The `IGenericServicesDbContext` interface conforms to the basic Entity Framework DbContext, so for GenericServices use your DbContext you need to add the `IGenericServicesDbContext` interface to it, i.e. 
 
 ```C#
 public class SampleWebAppDb : DbContext, IGenericServicesDbContext
