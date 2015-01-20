@@ -5,7 +5,7 @@
 * Step by step guide
 * Dependency Injection
 
-**Live example web sites**
+**Live example web sites!**
 * [Introduction/Basic web site](http://samplemvcwebapp.net/)
 * [Advanced/Complex web site](http://complex.samplemvcwebapp.net/)
 
