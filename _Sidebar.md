@@ -5,9 +5,8 @@
 **Introduction/Overview**
 * [[Why GenericServices?]]
 * [[Architecture Overview]]
-* [[Example Web sites]]
-* Step by step guide
-* Dependency Injection
+* [[Why DTOs?]]
+* [[Dependency Injection]]
 
 **Commands and options**
 * [[Introduction to Commands]]
@@ -24,7 +23,6 @@
 * [[Configuration Options]]
 
 **Data Transfer Objects (DTOs)**
-* Why DTOs?
 * [[DTO data copying]]
 * Basic use of DTOs
 * Complex use of DTOs
