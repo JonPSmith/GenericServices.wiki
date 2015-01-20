@@ -27,10 +27,10 @@ Have a good look at the [SampleMvcWebApp - Complex](http://complex.samplemvcweba
 
 I would also read the following two articles, especially the second one, as they describe the process that produced this demo site:
 
-#### Part 1: [Using Entity Framework with an Existing Database: Data Access](https://www.simple-talk.com/dotnet/.net-framework/using-entity-framework-with-an-existing-database-data-access/)
-#### Part 2: [Using Entity Framework with an Existing Database: User Interface](https://www.simple-talk.com/dotnet/asp.net/using-entity-framework-with-an-existing-database--user-interface/)
+1. [**Using Entity Framework with an Existing Database: Data Access**](https://www.simple-talk.com/dotnet/.net-framework/using-entity-framework-with-an-existing-database-data-access/)
+2. [**Using Entity Framework with an Existing Database: User Interface**](https://www.simple-talk.com/dotnet/asp.net/using-entity-framework-with-an-existing-database--user-interface/)
 
-Nappy coding!
+Happy coding!
 
 
 
