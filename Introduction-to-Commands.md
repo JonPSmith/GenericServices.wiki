@@ -7,6 +7,11 @@ The commands work out whether the type/class you provided is one or the other of
 * If the given type inherits from EfGenericDTO/EfGenericDTOAsync then it will do certain transformations on the data. See [PostsController](https://github.com/JonPSmith/SampleMvcWebApp/blob/master/SampleWebApp/Controllers/PostsController.cs) for example of using DTO with commands.
 * Otherwise it assumes the given type is a database (EF) class and then directly accesses that data. See [TagsController](https://github.com/JonPSmith/SampleMvcWebApp/blob/master/SampleWebApp/Controllers/TagsController.cs) for example of direct access to database class.
 
+### Data and command validation
+Entity Framework validates all the data before it writes or updates the database. If this validation fails it throws an exception. Other validation is done by SQL Server, again throwing an exception. Other issues, such as trying to read a entry that is no longer in the database is another issue that can throw an exception. 
+
+GenericServices tries to provide superior error checking and reporting back to the user. It does this by intelligently capturing all these exceptions and errors and returning a status with human readable messages from each of its commands. Please see the description of the [[ISuccessOrErrors]] interface for more information.
+
 ### Sync/Async support
 All the commands support both synchronous (sync) and asynchronous (async) access to the data. Async has become fairly easy since .NET 4.5 and provides better scalability for web applications. Examples are:
 - Data class (Tag), sync [TagsController](https://github.com/JonPSmith/SampleMvcWebApp/blob/master/SampleWebApp/Controllers/TagsController.cs)
