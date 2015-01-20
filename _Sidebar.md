@@ -2,11 +2,12 @@
 * [[Why GenericServices?]]
 * [[Architecture Overview]]
 * [[Example Web sites]]
-* **Live example web sites**
-  - [Basic web site](http://samplemvcwebapp.net/)
-  - [Advanced web site](http://complex.samplemvcwebapp.net/)
 * Step by step guide
 * Dependency Injection
+
+**Live example web sites**
+* [Introduction/Basic web site](http://samplemvcwebapp.net/)
+* [Advanced/Complex web site](http://complex.samplemvcwebapp.net/)
 
 **Commands and options**
 * [[Introduction to Commands]]
