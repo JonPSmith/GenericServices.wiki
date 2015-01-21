@@ -8,4 +8,10 @@ In fact if you have used ASP.NET MVC before you will have come across these type
 
 As the article in the 'Data Transfer Objects - DTOs' link above says, using DTOs can be hard work. I can attest to that as I hand coded data<->DTO coping in a medium sides application and there was a lot of code and most of it was boring and repetitive! That is why I developed GenericServices.
 
-GenericServices uses AutoMapper to to do the copying, which uses a convention-based mapping method. You can read all about that in [[DTO data copying]].
+### Solving the problem of DTOs
+
+GenericServices does three things to make using DTOs much easier. 
+
+1. GenericServices automates the data<->DTO copying for us uses [AutoMapper](http://automapper.org/). AutoMapper uses a convention-based mapping method. You can read how this all works in [[DTO data copying]]. 
+2. GenericServices has the concept of [[Calculated properties]]. These allow you to create new properties that combine, aggregate or generally change the existing properties into a more useful form for the presentation layer. See [this article](https://www.simple-talk.com/dotnet/asp.net/using-entity-framework-with-an-existing-database--user-interface/) for more on this.
+3. GenericServices provides two DTO abstract classes, `EfGenericDto` for normal sync operations and `EfGenericDtoAsync` for async (parallel) operations to act as a base for your DTOs. These classes hold all the variables and logic for controlling the data access operations, any part of which can be tapped into to handle specific needs. I suggest you look at the items under the **Data Transfer Objects (DTOs)** at the bottom of the Wiki sidebar for more information on that.
