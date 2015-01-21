@@ -17,10 +17,10 @@ and [SampleMvcWebApp - Complex](http://complex.samplemvcwebapp.net/) to see it i
 If it fits then dig into the code.
 
 ### I have decided to give GenericServices a try
-If the NuGet version is out (it isn't at the moment) then I would say build you application and give it a go.
-The [[Architecture Overview]] describes the setup I use, but you can do your own. 
+GenericServices is now on [NuGet](https://www.nuget.org/packages/GenericServices/) so you can build an application to give it a go.
+The [[Architecture Overview]] describes the setup I use, but you can do your own. It assumes you are using Entity Framework for your database access.
 
-I like Unit Tests so when you are getting started you might like to just build a few tests and see how they go. GenericServices has lots of [Unit Tests here](https://github.com/JonPSmith/GenericServices/tree/master/Tests/UnitTests) which you can look at. 
+I like Unit Tests so when I try a new package I normally build a few tests and see how they go. GenericServices has lots of [Unit Tests here](https://github.com/JonPSmith/GenericServices/tree/master/Tests/UnitTests) which you can look at. 
 
 ### I want to build complex applications
 Have a good look at the [SampleMvcWebApp - Complex](http://complex.samplemvcwebapp.net/) web site and the [source code](https://github.com/JonPSmith/SampleMvcWebAppComplex). For me that has quite a few interesting issues that it needs to deal with. 
