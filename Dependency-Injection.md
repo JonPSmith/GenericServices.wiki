@@ -1,6 +1,6 @@
 [Dependency Injection](http://www.codeproject.com/Articles/25380/Dependency-Injection-with-Autofac) (DI) is a really helpful way of linking up different classes at run time. If you don't know about it then follow the link above or Google it, or ignore it as you can use GenericServices without it if you like - see [a unit test](https://github.com/JonPSmith/GenericServices/blob/master/Tests/UnitTests/Group08CrudServices/Test02PostsDirect.cs) for examples of that.
 
-However I really like DI and have come up with a really nice way to implement it in MVC. Therefore I spent some time making sure GenericServices worked well with DI. I will give you links to the key parts in [SampleMvcWedApp](http://samplemvcwebapp.net/) that makes GenericServices work with with DI. 
+However I really like DI and have come up with a really nice way to implement it in MVC. Therefore I spent some time making sure GenericServices worked well with DI.  
 
 ### A worked example
 Taking the [SampleMvcWebApp](https://github.com/JonPSmith/SampleMvcWebApp) application as an example here is how DI has been set up in it. NOTE: I use [AutoFac](http://autofac.org/) as my chosen DI tool, but any DI will work.
@@ -18,7 +18,7 @@ Taking the [SampleMvcWebApp](https://github.com/JonPSmith/SampleMvcWebApp) appli
   - **Important**. It Autowires the GenericServices assembly using the line of code below. This is what makes the GenericServices methods available.
 
 ```C#
-      builder.RegisterAssemblyTypes(typeof(IListService).Assembly).AsImplementedInterfaces();
+builder.RegisterAssemblyTypes(typeof(IListService).Assembly).AsImplementedInterfaces();
 ```
 
 #### 3. PresentationLayer
