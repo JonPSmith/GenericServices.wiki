@@ -1,4 +1,4 @@
-## Welcome to the GenericServices wiki!
+## Welcome to the GenericServices wiki
 
 The Wiki now contains quite a bit of information - see the sidebar to the right. Here are some suggestions for you depending on what you are after.
 
