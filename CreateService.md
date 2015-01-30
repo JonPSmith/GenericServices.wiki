@@ -8,7 +8,7 @@ fill in the properties etc to create a new data item.
 You define what you require by providing of type T, 
 where T is either a data class or a DTO of the right type. 
 
-If the item is a DTO then method `SetupSecondaryData` is called (unless you suppress it - see ???). 
+If the item is a DTO then method `SetupSecondaryData` is called (unless you suppress it - see [CrudSalesOrderDetailDto](https://github.com/JonPSmith/SampleMvcWebAppComplex/blob/master/ServiceLayer/OrdersServices/CrudSalesOrderDetailDto.cs) where `SetupSecondaryData` is not needed). 
 This allows the developer to overide `SetupSecondaryData` and add any other property setup
 needed in the Dto. See [DetailPostDto](https://github.com/JonPSmith/SampleMvcWebApp/blob/master/ServiceLayer/PostServices/Concrete/DetailPostDto.cs)
 for an example of overriding `SetupSecondaryData` to provide information for dropdown lists to help the user choose the correct `author` and `tags`.
@@ -43,7 +43,7 @@ If the status is not valid then the command calls `SetupSecondaryData`
 to ensure any secondary properties needed to create the item are set 
 (see CreateSetupServices above on why this is called).
 
-**Note:** when a new entry is created then the primary key(s) of the created are filled in. If it is a direct create then EF does that. If it is a create via a DTO then the primary key(s) of the main database class, i.e. the database class mentioned in the EfGenericDto/EfGenericDtoAsync definition, are copied back into the DTO. This is useful if you want to hand on the primary key(s) of the newly created entry to another part of the program. (See example ???)
+**Note:** when a new entry is created then the primary key(s) of the created are filled in. If it is a direct create then EF does that. If it is a create via a DTO then the primary key(s) of the main database class, i.e. the database class mentioned in the EfGenericDto/EfGenericDtoAsync definition, are copied back into the DTO. This is useful if you want to hand on the primary key(s) of the newly created entry to another part of the program. (See example `NewOrder` action in [OrdersController](https://github.com/JonPSmith/SampleMvcWebAppComplex/blob/master/SampleMvcWebAppComplex/Controllers/OrdersController.cs). Not that it uses the SalesOrderID of the newly created SalesOderHeader to hand onto the next stage)
 
 One other command exists in the DTO version, called `ResetDto( dto)`. 
 This should be called if there any model errors as, if required, it calls `SetupSecondaryData`
