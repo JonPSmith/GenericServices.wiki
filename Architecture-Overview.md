@@ -15,5 +15,5 @@ You can also get a good idea of the architecture by looking at the example web s
 3. **Service Layer:** sometimes called the Application layer. This layer's job is to format the data flowing from the Data Layer and the Business Layer to/from the format that the Presentation Layer needs. This is where GenericService and the associated DTOs are defined to handle the Data Layer to Presentation Layer communication.
 4. **Presentation Layer:** sometimes called the UI (User Interface) Layer. This section’s job is to present the formatted data from the Service Layer to either a user via a web page, to another system via say a RESTful interface. 
 
-**NOTE**. GenericServices is designed to be easy to use with Dependency Injection (DI), which is a way of linking to services. See the section called *How DI is used in SampleMvcWebApp* on [this page]() in the example web site for more information.
+**NOTE**. GenericServices is designed to be easy to use with Dependency Injection (DI), which is a way of linking to services. See the section [[Dependency Injection]] page in the Wiki for full details of how it is implemented in the [SampleMvcWebApp](http://samplemvcwebapp.net/).
 
