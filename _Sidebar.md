@@ -22,7 +22,7 @@
   - [[IGenericServicesDbContext]]
   - [[ISuccessOrErrors]]
 * [[Calculated properties]]
-* [[DoNotCopyBackToDatabase]]
+* [[DoNotCopyBackToDatabase]] attribute
 * [[Configuration Options]]
 
 **Data Transfer Objects (DTOs)**
