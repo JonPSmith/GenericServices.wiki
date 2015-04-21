@@ -10,3 +10,6 @@ In the [Providing extra data](SetupSecondaryData) example we had dropdownlists t
 
 #### [Domain-Driven Design](http://dddcommunity.org/learning-ddd/what_is_ddd/) (DDD) database
 If you are using DDD it is pretty certain you will need to override the `CreateDataFromDto` and `UpdateDataFromDto` methods on many data classes. This is because a DDD design will not allow write access to some database properties, but instead provide methods or a static factory for create and update. 
+
+#### Handling special situations in Create and Update
+Create and Update of data via DTOs is complex. I have written [a long article](http://www.thereformedprogrammer.net/genericservices-masterclass-a-deeper-look-at-create-and-update/) about this subject on my technical Blog site, www.thereformedprogrammer.net .
