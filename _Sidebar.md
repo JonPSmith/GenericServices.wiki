@@ -32,5 +32,5 @@
   * [Providing extra data](SetupSecondaryData)
   * [[Nested DTOs]]
   * [[Override database access]]
-  * [[Create/Update]]
+  * [[Create and Update]]
 
