@@ -22,13 +22,14 @@ There are a very small number of cases where you need delete to do a bit more. T
  
 The two commands are:
 
-- `Func<IGenericServicesDbContext, TEntity, ISuccessOrErrors> removeRelationships,
+- `ISuccessOrErrors DeleteWithRelationships<TEntity>(
+Func<IGenericServicesDbContext, TEntity, ISuccessOrErrors> removeRelationships,
             params object[] key` - sync
-- `Task<ISuccessOrErrors> DeleteWithRelationships<TEntity>(
+- `Task<ISuccessOrErrors> DeleteWithRelationshipsAsync<TEntity>(
 Func<IGenericServicesDbContext, TEntity, Task<ISuccessOrErrors>> removeRelationshipsAsync,
             params object[] key` - async
 
-The provided method for the `removeRelationshipsAsync` parameter is called after the specified data entry is found but before that entry has been marked as deleted. On its call it is provided with two parameters:
+The provided method for the `removeRelationships` (sync & async) parameter is called after the specified data entry is found but before that entry has been marked as deleted. On its call it is provided with two parameters:
 
 1. The DbContext of this call so it can access the database.
 2. The entry found for deletion.
